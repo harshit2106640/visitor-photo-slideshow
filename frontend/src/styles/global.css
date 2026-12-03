@@ -1,0 +1,554 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background: #f1f5f9;
+  color: #1e293b;
+}
+
+.register-page {
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 20px;
+}
+
+.register-card {
+  width: 100%;
+  max-width: 440px;
+  padding: 40px;
+  background: white;
+  border-radius: 14px;
+  box-shadow: 0 8px 30px rgba(0, 0, 0, 0.08);
+}
+
+.register-card h1 {
+  text-align: center;
+  font-size: 27px;
+  margin-bottom: 12px;
+}
+
+.subtitle {
+  text-align: center;
+  color: #64748b;
+  margin-bottom: 30px;
+}
+
+.register-card label {
+  display: block;
+  margin-bottom: 8px;
+  font-weight: bold;
+}
+
+.register-card input {
+  width: 100%;
+  padding: 13px;
+  border: 1px solid #cbd5e1;
+  border-radius: 7px;
+  font-size: 16px;
+  margin-bottom: 20px;
+}
+
+.register-card button {
+  width: 100%;
+  padding: 14px;
+  border: none;
+  border-radius: 7px;
+  background: #2563eb;
+  color: white;
+  font-size: 16px;
+  cursor: pointer;
+}
+
+.register-card button:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+}
+
+.success-message {
+  color: #15803d;
+  text-align: center;
+  margin-top: 20px;
+}
+
+.error-message {
+  color: #dc2626;
+  text-align: center;
+  margin-top: 20px;
+}
+
+.upload-page {
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 20px;
+}
+
+.upload-card {
+  width: 100%;
+  max-width: 600px;
+  padding: 35px;
+  background: white;
+  border-radius: 14px;
+  box-shadow: 0 8px 30px rgba(0, 0, 0, 0.08);
+}
+
+.upload-card h1 {
+  text-align: center;
+  margin-bottom: 12px;
+}
+
+.upload-card .subtitle {
+  text-align: center;
+  color: #64748b;
+  margin-bottom: 30px;
+}
+
+.upload-card > form > label {
+  display: block;
+  font-weight: bold;
+  margin-bottom: 10px;
+}
+
+.upload-card input[type="file"] {
+  width: 100%;
+  margin-bottom: 10px;
+}
+
+.file-info {
+  color: #64748b;
+  font-size: 13px;
+}
+
+.selected-files {
+  margin: 20px 0;
+  padding: 15px;
+  background: #f1f5f9;
+  border-radius: 8px;
+  overflow-wrap: anywhere;
+}
+
+.selected-files p {
+  font-size: 14px;
+}
+
+.consent-box {
+  margin: 20px 0;
+  padding: 15px;
+  background: #eff6ff;
+  border-radius: 8px;
+}
+
+.consent-label {
+  display: flex;
+  align-items: flex-start;
+  gap: 10px;
+  line-height: 1.5;
+  font-size: 14px;
+}
+
+.consent-label input {
+  margin-top: 4px;
+}
+
+.upload-card button {
+  width: 100%;
+  padding: 14px;
+  border: none;
+  border-radius: 7px;
+  background: #2563eb;
+  color: white;
+  font-size: 16px;
+  cursor: pointer;
+}
+
+.upload-card button:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+}
+
+
+
+.gallery-page {
+  min-height: 100vh;
+  padding: 40px 20px;
+}
+
+.gallery-container {
+  max-width: 1200px;
+  margin: auto;
+}
+
+.gallery-container h1 {
+  text-align: center;
+}
+
+.gallery-subtitle {
+  text-align: center;
+  color: #64748b;
+  margin-bottom: 35px;
+}
+
+.photo-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 24px;
+}
+
+.photo-card {
+  background: white;
+  border-radius: 12px;
+  overflow: hidden;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.08);
+}
+
+.photo-card img {
+  width: 100%;
+  height: 230px;
+  object-fit: cover;
+  display: block;
+}
+
+.photo-details {
+  padding: 18px;
+}
+
+.photo-details h3 {
+  overflow-wrap: anywhere;
+}
+
+.photo-details p {
+  font-size: 14px;
+  color: #475569;
+}
+
+.photo-details button {
+  width: 100%;
+  padding: 11px;
+  margin-top: 10px;
+  border: none;
+  border-radius: 6px;
+  color: white;
+  cursor: pointer;
+}
+
+.withdraw-button {
+  background: #d97706;
+}
+
+.delete-button {
+  background: #dc2626;
+}
+
+@media (max-width: 600px) {
+  .gallery-page {
+    padding: 25px 14px;
+  }
+}
+
+
+.gallery-link {
+  text-align: center;
+  margin-top: 20px;
+}
+
+.gallery-link a {
+  color: #2563eb;
+  text-decoration: none;
+  font-weight: bold;
+}
+
+
+
+.slideshow-page {
+  min-height: calc(100vh - 65px);
+  background: #0f172a;
+  color: white;
+  padding: 25px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.slideshow-header {
+  text-align: center;
+  margin-bottom: 20px;
+}
+
+.slideshow-header h1 {
+  margin-bottom: 8px;
+}
+
+.slideshow-header p {
+  color: #cbd5e1;
+}
+
+.slideshow-container {
+  width: 100%;
+  max-width: 1100px;
+  height: min(65vh, 650px);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background: #020617;
+  border-radius: 12px;
+  overflow: hidden;
+}
+
+.slideshow-image {
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+}
+
+.slideshow-controls {
+  width: 100%;
+  max-width: 800px;
+  text-align: center;
+  margin-top: 25px;
+}
+
+.navigation-controls {
+  display: flex;
+  justify-content: center;
+  gap: 15px;
+}
+
+.slideshow-controls button {
+  padding: 12px 24px;
+  border: none;
+  border-radius: 7px;
+  background: #2563eb;
+  color: white;
+  cursor: pointer;
+  font-size: 15px;
+}
+
+.slideshow-controls button:hover {
+  background: #1d4ed8;
+}
+
+.timing-control {
+  margin-top: 25px;
+}
+
+.timing-control label {
+  display: block;
+  margin-bottom: 10px;
+}
+
+.timing-control input {
+  width: 220px;
+}
+
+.photo-counter {
+  color: #cbd5e1;
+}
+
+.fullscreen-button {
+  margin-top: 10px;
+}
+
+.slideshow-message {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+  padding: 20px;
+}
+
+@media (max-width: 600px) {
+  .slideshow-page {
+    padding: 15px;
+  }
+
+  .slideshow-container {
+    height: 50vh;
+  }
+
+  .navigation-controls {
+    gap: 8px;
+  }
+
+  .slideshow-controls button {
+    padding: 10px 15px;
+  }
+}
+
+
+
+.navbar {
+  width: 100%;
+  min-height: 65px;
+  padding: 12px 30px;
+  background: #ffffff;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 20px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.08);
+  position: relative;
+  z-index: 10;
+}
+
+.navbar-brand {
+  font-size: 19px;
+  font-weight: bold;
+  color: #1e293b;
+}
+
+.navbar-links {
+  display: flex;
+  align-items: center;
+  gap: 22px;
+  flex-wrap: wrap;
+}
+
+.navbar-links a {
+  color: #475569;
+  text-decoration: none;
+  font-size: 14px;
+  font-weight: 600;
+}
+
+.navbar-links a.active {
+  color: #2563eb;
+}
+
+.navbar-links a:hover {
+  color: #2563eb;
+}
+
+@media (max-width: 650px) {
+  .navbar {
+    flex-direction: column;
+    padding: 15px;
+  }
+
+  .navbar-links {
+    justify-content: center;
+    gap: 14px;
+  }
+}
+
+
+
+/* Global responsive improvements */
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  min-width: 320px;
+  overflow-x: hidden;
+}
+
+button,
+input {
+  font: inherit;
+}
+
+button:focus-visible,
+a:focus-visible,
+input:focus-visible {
+  outline: 3px solid #93c5fd;
+  outline-offset: 3px;
+}
+
+img {
+  max-width: 100%;
+}
+
+/* Tablet screens */
+@media (min-width: 601px) and (max-width: 1024px) {
+  .gallery-container {
+    padding: 0 15px;
+  }
+
+  .photo-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .upload-card,
+  .register-card {
+    max-width: 550px;
+  }
+
+  .slideshow-container {
+    height: 60vh;
+  }
+}
+
+/* Mobile screens */
+@media (max-width: 600px) {
+  .register-card,
+  .upload-card {
+    padding: 22px;
+  }
+
+  .register-card h1 {
+    font-size: 23px;
+  }
+
+  .upload-card h1 {
+    font-size: 23px;
+  }
+
+  .photo-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .photo-card img {
+    height: 250px;
+  }
+
+  .slideshow-container {
+    height: 45vh;
+    min-height: 220px;
+  }
+
+  .slideshow-header h1 {
+    font-size: 23px;
+  }
+
+  .navigation-controls {
+    flex-wrap: wrap;
+  }
+
+  .timing-control input {
+    max-width: 90%;
+  }
+}
+
+/* Large desktop and television screens */
+@media (min-width: 1600px) {
+  .gallery-container {
+    max-width: 1500px;
+  }
+
+  .photo-grid {
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+  }
+
+  .slideshow-container {
+    max-width: 1500px;
+    height: 72vh;
+  }
+
+  .slideshow-header h1 {
+    font-size: 38px;
+  }
+
+  .slideshow-controls button {
+    font-size: 18px;
+    padding: 15px 30px;
+  }
+}
